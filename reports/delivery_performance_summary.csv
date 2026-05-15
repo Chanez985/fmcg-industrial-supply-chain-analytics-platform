@@ -1,0 +1,5 @@
+delivery_status,Orders,Revenue,Net_Revenue_After_Returns,Return_Orders,Orders_Share,Return_Rate
+Late,19777,1843190646.68,1820812322.19,661,38.03,3.34
+Not Delivered,40,0.0,0.0,0,0.08,0.0
+On Time,27502,2541552302.03,2511122581.13,954,52.89,3.47
+Very Late,4681,421315565.21,416490048.88,147,9.0,3.14

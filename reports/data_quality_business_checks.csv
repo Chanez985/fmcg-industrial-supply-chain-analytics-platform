@@ -1,0 +1,38 @@
+Category,Quality_Check,Number_of_Records,Percentage
+Sales Orders,Orders with zero or negative quantity ordered,0,0.0
+Sales Orders,Orders with negative quantity delivered,0,0.0
+Sales Orders,Orders where delivered quantity exceeds ordered quantity,0,0.0
+Sales Orders,Delivered orders with zero revenue,0,0.0
+Sales Orders,Orders with negative revenue,0,0.0
+Sales Orders,Orders with negative gross margin,50,0.1
+Sales Orders,Orders with gross margin rate above 100%,0,0.0
+Sales Orders,Orders with discount rate above 30%,0,0.0
+Sales Orders,Cancelled / Stockout orders with delivered quantity > 0,0,0.0
+Sales Orders,Delivered orders with delivered quantity = 0,0,0.0
+Sales Orders,Partially delivered orders with delivered quantity equal ordered quantity,0,0.0
+Deliveries,Deliveries with promised date before order date,0,0.0
+Deliveries,Deliveries with actual date before order date,0,0.0
+Deliveries,Deliveries marked on-time with positive delay,0,0.0
+Deliveries,Deliveries marked late with delay <= 0,0,0.0
+Deliveries,Very late deliveries,4681,9.0
+Deliveries,Not delivered records,40,0.08
+Deliveries,Missing actual delivery dates,0,0.0
+Inventory,Inventory records with negative beginning stock,0,0.0
+Inventory,Inventory records with negative received quantity,0,0.0
+Inventory,Inventory records with negative sold quantity,0,0.0
+Inventory,Inventory records with negative ending stock,0,0.0
+Inventory,Inventory records with missing stock coverage,0,0.0
+Inventory,Stockout records,20,0.93
+Inventory,Overstock records,676,31.3
+Inventory,Records where sold quantity exceeds beginning + received stock,16,0.74
+Production,Production records with negative planned units,0,0.0
+Production,Production records with negative produced units,0,0.0
+Production,Production records where produced units exceed capacity,0,0.0
+Production,Production utilization above 100%,0,0.0
+Production,Production utilization below 50%,0,0.0
+Production,Defect rate above 4%,237,10.97
+Returns,Returns with return date before order date,0,0.0
+Returns,Returns with returned quantity <= 0,0,0.0
+Returns,Returns where returned quantity exceeds delivered quantity,0,0.0
+Returns,Returns with negative return amount,0,0.0
+Returns,Returns linked to orders with zero delivered quantity,0,0.0

@@ -1,0 +1,421 @@
+customer_id,customer_name,customer_segment,sales_channel,region_id,wilaya,region_group,customer_since
+CUS0001,Customer_0001,Online Customer,E-commerce,REG001,Alger,Centre,2023-05-17
+CUS0002,Customer_0002,Distributor,Wholesale,REG018,Skikda,Est,2019-12-15
+CUS0003,Customer_0003,Supermarket,Modern Trade,REG001,Alger,Centre,2021-03-03
+CUS0004,Customer_0004,Distributor,Wholesale,REG001,Alger,Centre,2020-07-21
+CUS0005,Customer_0005,Small Retailer,Traditional Retail,REG008,Batna,Est,2019-02-25
+CUS0006,Customer_0006,Small Retailer,Traditional Retail,REG014,Ghardaïa,Sud,2022-03-20
+CUS0007,Customer_0007,Corporate Client,Corporate / B2B,REG001,Alger,Centre,2022-12-20
+CUS0008,Customer_0008,Online Customer,E-commerce,REG011,Biskra,Sud,2019-06-25
+CUS0009,Customer_0009,Supermarket,Modern Trade,REG013,Adrar,Sud,2018-05-16
+CUS0010,Customer_0010,Corporate Client,Corporate / B2B,REG004,Sétif,Est,2017-04-24
+CUS0011,Customer_0011,Online Customer,E-commerce,REG013,Adrar,Sud,2019-03-04
+CUS0012,Customer_0012,Small Retailer,Traditional Retail,REG005,Blida,Centre,2019-02-20
+CUS0013,Customer_0013,Distributor,Wholesale,REG014,Ghardaïa,Sud,2021-12-03
+CUS0014,Customer_0014,Corporate Client,Corporate / B2B,REG002,Oran,Ouest,2021-07-30
+CUS0015,Customer_0015,Corporate Client,Corporate / B2B,REG008,Batna,Est,2022-09-03
+CUS0016,Customer_0016,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2019-07-12
+CUS0017,Customer_0017,Online Customer,E-commerce,REG002,Oran,Ouest,2022-03-24
+CUS0018,Customer_0018,Small Retailer,Traditional Retail,REG008,Batna,Est,2020-06-03
+CUS0019,Customer_0019,Small Retailer,Traditional Retail,REG001,Alger,Centre,2020-05-25
+CUS0020,Customer_0020,Small Retailer,Traditional Retail,REG012,Ouargla,Sud,2021-12-03
+CUS0021,Customer_0021,Online Customer,E-commerce,REG001,Alger,Centre,2021-01-29
+CUS0022,Customer_0022,Online Customer,E-commerce,REG002,Oran,Ouest,2022-03-27
+CUS0023,Customer_0023,Online Customer,E-commerce,REG007,Annaba,Est,2019-11-28
+CUS0024,Customer_0024,Corporate Client,Corporate / B2B,REG012,Ouargla,Sud,2021-02-17
+CUS0025,Customer_0025,Small Retailer,Traditional Retail,REG017,Sidi Bel Abbès,Ouest,2022-07-07
+CUS0026,Customer_0026,Small Retailer,Traditional Retail,REG001,Alger,Centre,2020-12-27
+CUS0027,Customer_0027,Distributor,Wholesale,REG017,Sidi Bel Abbès,Ouest,2021-05-31
+CUS0028,Customer_0028,Distributor,Wholesale,REG005,Blida,Centre,2017-08-28
+CUS0029,Customer_0029,Corporate Client,Corporate / B2B,REG020,Boumerdès,Centre,2023-01-22
+CUS0030,Customer_0030,Distributor,Wholesale,REG007,Annaba,Est,2021-03-30
+CUS0031,Customer_0031,Small Retailer,Traditional Retail,REG016,Mostaganem,Ouest,2021-05-10
+CUS0032,Customer_0032,Supermarket,Modern Trade,REG018,Skikda,Est,2022-04-12
+CUS0033,Customer_0033,Small Retailer,Traditional Retail,REG001,Alger,Centre,2021-10-26
+CUS0034,Customer_0034,Supermarket,Modern Trade,REG024,Tipaza,Centre,2023-09-25
+CUS0035,Customer_0035,Online Customer,E-commerce,REG009,Tlemcen,Ouest,2020-10-30
+CUS0036,Customer_0036,Small Retailer,Traditional Retail,REG003,Constantine,Est,2021-03-04
+CUS0037,Customer_0037,Small Retailer,Traditional Retail,REG003,Constantine,Est,2021-02-17
+CUS0038,Customer_0038,Supermarket,Modern Trade,REG023,Mascara,Ouest,2023-08-11
+CUS0039,Customer_0039,Small Retailer,Traditional Retail,REG006,Tizi Ouzou,Centre,2019-12-23
+CUS0040,Customer_0040,Small Retailer,Traditional Retail,REG005,Blida,Centre,2021-04-13
+CUS0041,Customer_0041,Small Retailer,Traditional Retail,REG003,Constantine,Est,2018-10-04
+CUS0042,Customer_0042,Distributor,Wholesale,REG020,Boumerdès,Centre,2018-11-19
+CUS0043,Customer_0043,Supermarket,Modern Trade,REG020,Boumerdès,Centre,2019-06-09
+CUS0044,Customer_0044,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2022-06-01
+CUS0045,Customer_0045,Online Customer,E-commerce,REG017,Sidi Bel Abbès,Ouest,2018-04-07
+CUS0046,Customer_0046,Online Customer,E-commerce,REG001,Alger,Centre,2018-06-18
+CUS0047,Customer_0047,Corporate Client,Corporate / B2B,REG001,Alger,Centre,2022-05-25
+CUS0048,Customer_0048,Small Retailer,Traditional Retail,REG008,Batna,Est,2020-05-22
+CUS0049,Customer_0049,Supermarket,Modern Trade,REG004,Sétif,Est,2021-01-20
+CUS0050,Customer_0050,Distributor,Wholesale,REG002,Oran,Ouest,2023-07-09
+CUS0051,Customer_0051,Supermarket,Modern Trade,REG010,Béjaïa,Centre,2020-11-10
+CUS0052,Customer_0052,Small Retailer,Traditional Retail,REG007,Annaba,Est,2023-02-02
+CUS0053,Customer_0053,Supermarket,Modern Trade,REG014,Ghardaïa,Sud,2022-03-06
+CUS0054,Customer_0054,Distributor,Wholesale,REG015,Chlef,Ouest,2021-11-04
+CUS0055,Customer_0055,Online Customer,E-commerce,REG020,Boumerdès,Centre,2019-12-18
+CUS0056,Customer_0056,Distributor,Wholesale,REG015,Chlef,Ouest,2019-07-10
+CUS0057,Customer_0057,Corporate Client,Corporate / B2B,REG003,Constantine,Est,2019-03-13
+CUS0058,Customer_0058,Supermarket,Modern Trade,REG001,Alger,Centre,2017-12-24
+CUS0059,Customer_0059,Supermarket,Modern Trade,REG015,Chlef,Ouest,2018-06-30
+CUS0060,Customer_0060,Small Retailer,Traditional Retail,REG023,Mascara,Ouest,2017-08-13
+CUS0061,Customer_0061,Supermarket,Modern Trade,REG001,Alger,Centre,2017-11-30
+CUS0062,Customer_0062,Small Retailer,Traditional Retail,REG005,Blida,Centre,2023-08-05
+CUS0063,Customer_0063,Online Customer,E-commerce,REG014,Ghardaïa,Sud,2023-07-20
+CUS0064,Customer_0064,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2018-05-18
+CUS0065,Customer_0065,Corporate Client,Corporate / B2B,REG002,Oran,Ouest,2018-03-17
+CUS0066,Customer_0066,Small Retailer,Traditional Retail,REG022,Mila,Est,2019-11-24
+CUS0067,Customer_0067,Corporate Client,Corporate / B2B,REG004,Sétif,Est,2019-02-23
+CUS0068,Customer_0068,Online Customer,E-commerce,REG012,Ouargla,Sud,2023-07-15
+CUS0069,Customer_0069,Small Retailer,Traditional Retail,REG018,Skikda,Est,2020-10-21
+CUS0070,Customer_0070,Distributor,Wholesale,REG010,Béjaïa,Centre,2023-10-12
+CUS0071,Customer_0071,Distributor,Wholesale,REG007,Annaba,Est,2021-08-16
+CUS0072,Customer_0072,Supermarket,Modern Trade,REG002,Oran,Ouest,2017-12-29
+CUS0073,Customer_0073,Supermarket,Modern Trade,REG012,Ouargla,Sud,2020-05-15
+CUS0074,Customer_0074,Corporate Client,Corporate / B2B,REG003,Constantine,Est,2021-12-18
+CUS0075,Customer_0075,Online Customer,E-commerce,REG003,Constantine,Est,2021-12-08
+CUS0076,Customer_0076,Small Retailer,Traditional Retail,REG001,Alger,Centre,2018-05-23
+CUS0077,Customer_0077,Small Retailer,Traditional Retail,REG015,Chlef,Ouest,2022-12-26
+CUS0078,Customer_0078,Distributor,Wholesale,REG024,Tipaza,Centre,2019-01-30
+CUS0079,Customer_0079,Small Retailer,Traditional Retail,REG006,Tizi Ouzou,Centre,2018-05-30
+CUS0080,Customer_0080,Online Customer,E-commerce,REG003,Constantine,Est,2019-01-19
+CUS0081,Customer_0081,Distributor,Wholesale,REG015,Chlef,Ouest,2022-09-25
+CUS0082,Customer_0082,Distributor,Wholesale,REG012,Ouargla,Sud,2021-03-22
+CUS0083,Customer_0083,Corporate Client,Corporate / B2B,REG001,Alger,Centre,2022-03-05
+CUS0084,Customer_0084,Small Retailer,Traditional Retail,REG010,Béjaïa,Centre,2019-08-20
+CUS0085,Customer_0085,Distributor,Wholesale,REG011,Biskra,Sud,2018-12-01
+CUS0086,Customer_0086,Corporate Client,Corporate / B2B,REG013,Adrar,Sud,2023-05-01
+CUS0087,Customer_0087,Small Retailer,Traditional Retail,REG021,El Oued,Sud,2022-05-22
+CUS0088,Customer_0088,Distributor,Wholesale,REG012,Ouargla,Sud,2021-08-31
+CUS0089,Customer_0089,Corporate Client,Corporate / B2B,REG015,Chlef,Ouest,2019-05-25
+CUS0090,Customer_0090,Supermarket,Modern Trade,REG012,Ouargla,Sud,2023-11-01
+CUS0091,Customer_0091,Online Customer,E-commerce,REG003,Constantine,Est,2022-04-29
+CUS0092,Customer_0092,Corporate Client,Corporate / B2B,REG004,Sétif,Est,2019-05-01
+CUS0093,Customer_0093,Distributor,Wholesale,REG011,Biskra,Sud,2023-06-26
+CUS0094,Customer_0094,Distributor,Wholesale,REG001,Alger,Centre,2018-04-02
+CUS0095,Customer_0095,Online Customer,E-commerce,REG006,Tizi Ouzou,Centre,2023-02-15
+CUS0096,Customer_0096,Online Customer,E-commerce,REG005,Blida,Centre,2023-01-06
+CUS0097,Customer_0097,Small Retailer,Traditional Retail,REG003,Constantine,Est,2022-02-11
+CUS0098,Customer_0098,Supermarket,Modern Trade,REG002,Oran,Ouest,2018-11-27
+CUS0099,Customer_0099,Small Retailer,Traditional Retail,REG014,Ghardaïa,Sud,2017-11-13
+CUS0100,Customer_0100,Distributor,Wholesale,REG004,Sétif,Est,2017-05-17
+CUS0101,Customer_0101,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2018-06-25
+CUS0102,Customer_0102,Supermarket,Modern Trade,REG005,Blida,Centre,2017-05-25
+CUS0103,Customer_0103,Online Customer,E-commerce,REG019,Médéa,Centre,2017-10-21
+CUS0104,Customer_0104,Supermarket,Modern Trade,REG020,Boumerdès,Centre,2020-05-07
+CUS0105,Customer_0105,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2021-03-09
+CUS0106,Customer_0106,Corporate Client,Corporate / B2B,REG009,Tlemcen,Ouest,2017-11-27
+CUS0107,Customer_0107,Small Retailer,Traditional Retail,REG003,Constantine,Est,2020-11-15
+CUS0108,Customer_0108,Supermarket,Modern Trade,REG005,Blida,Centre,2020-06-21
+CUS0109,Customer_0109,Supermarket,Modern Trade,REG014,Ghardaïa,Sud,2017-07-27
+CUS0110,Customer_0110,Small Retailer,Traditional Retail,REG023,Mascara,Ouest,2023-03-31
+CUS0111,Customer_0111,Corporate Client,Corporate / B2B,REG012,Ouargla,Sud,2020-06-04
+CUS0112,Customer_0112,Supermarket,Modern Trade,REG004,Sétif,Est,2021-04-28
+CUS0113,Customer_0113,Small Retailer,Traditional Retail,REG013,Adrar,Sud,2017-03-07
+CUS0114,Customer_0114,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2018-06-12
+CUS0115,Customer_0115,Distributor,Wholesale,REG003,Constantine,Est,2018-04-09
+CUS0116,Customer_0116,Distributor,Wholesale,REG003,Constantine,Est,2020-01-21
+CUS0117,Customer_0117,Small Retailer,Traditional Retail,REG020,Boumerdès,Centre,2017-05-19
+CUS0118,Customer_0118,Supermarket,Modern Trade,REG024,Tipaza,Centre,2017-12-02
+CUS0119,Customer_0119,Online Customer,E-commerce,REG003,Constantine,Est,2023-01-04
+CUS0120,Customer_0120,Small Retailer,Traditional Retail,REG010,Béjaïa,Centre,2018-09-26
+CUS0121,Customer_0121,Corporate Client,Corporate / B2B,REG018,Skikda,Est,2020-04-01
+CUS0122,Customer_0122,Supermarket,Modern Trade,REG013,Adrar,Sud,2020-11-05
+CUS0123,Customer_0123,Supermarket,Modern Trade,REG010,Béjaïa,Centre,2021-01-27
+CUS0124,Customer_0124,Small Retailer,Traditional Retail,REG011,Biskra,Sud,2020-10-16
+CUS0125,Customer_0125,Online Customer,E-commerce,REG020,Boumerdès,Centre,2022-07-02
+CUS0126,Customer_0126,Distributor,Wholesale,REG002,Oran,Ouest,2022-06-27
+CUS0127,Customer_0127,Supermarket,Modern Trade,REG022,Mila,Est,2021-02-05
+CUS0128,Customer_0128,Corporate Client,Corporate / B2B,REG005,Blida,Centre,2020-02-04
+CUS0129,Customer_0129,Distributor,Wholesale,REG004,Sétif,Est,2021-11-22
+CUS0130,Customer_0130,Supermarket,Modern Trade,REG010,Béjaïa,Centre,2019-09-28
+CUS0131,Customer_0131,Supermarket,Modern Trade,REG011,Biskra,Sud,2017-06-08
+CUS0132,Customer_0132,Small Retailer,Traditional Retail,REG003,Constantine,Est,2021-03-16
+CUS0133,Customer_0133,Supermarket,Modern Trade,REG008,Batna,Est,2017-05-02
+CUS0134,Customer_0134,Supermarket,Modern Trade,REG009,Tlemcen,Ouest,2020-08-12
+CUS0135,Customer_0135,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2023-01-03
+CUS0136,Customer_0136,Supermarket,Modern Trade,REG010,Béjaïa,Centre,2023-09-21
+CUS0137,Customer_0137,Online Customer,E-commerce,REG017,Sidi Bel Abbès,Ouest,2017-03-27
+CUS0138,Customer_0138,Small Retailer,Traditional Retail,REG023,Mascara,Ouest,2022-09-22
+CUS0139,Customer_0139,Corporate Client,Corporate / B2B,REG007,Annaba,Est,2020-09-11
+CUS0140,Customer_0140,Distributor,Wholesale,REG023,Mascara,Ouest,2023-09-13
+CUS0141,Customer_0141,Corporate Client,Corporate / B2B,REG001,Alger,Centre,2022-07-21
+CUS0142,Customer_0142,Small Retailer,Traditional Retail,REG003,Constantine,Est,2021-03-14
+CUS0143,Customer_0143,Small Retailer,Traditional Retail,REG004,Sétif,Est,2019-03-16
+CUS0144,Customer_0144,Supermarket,Modern Trade,REG018,Skikda,Est,2023-07-20
+CUS0145,Customer_0145,Distributor,Wholesale,REG011,Biskra,Sud,2017-12-26
+CUS0146,Customer_0146,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2020-12-05
+CUS0147,Customer_0147,Distributor,Wholesale,REG009,Tlemcen,Ouest,2017-05-18
+CUS0148,Customer_0148,Small Retailer,Traditional Retail,REG018,Skikda,Est,2021-03-26
+CUS0149,Customer_0149,Supermarket,Modern Trade,REG023,Mascara,Ouest,2018-11-30
+CUS0150,Customer_0150,Supermarket,Modern Trade,REG018,Skikda,Est,2019-02-28
+CUS0151,Customer_0151,Corporate Client,Corporate / B2B,REG012,Ouargla,Sud,2020-04-11
+CUS0152,Customer_0152,Small Retailer,Traditional Retail,REG020,Boumerdès,Centre,2022-05-31
+CUS0153,Customer_0153,Small Retailer,Traditional Retail,REG012,Ouargla,Sud,2019-04-21
+CUS0154,Customer_0154,Corporate Client,Corporate / B2B,REG019,Médéa,Centre,2021-11-13
+CUS0155,Customer_0155,Small Retailer,Traditional Retail,REG010,Béjaïa,Centre,2019-06-13
+CUS0156,Customer_0156,Online Customer,E-commerce,REG004,Sétif,Est,2023-06-10
+CUS0157,Customer_0157,Small Retailer,Traditional Retail,REG017,Sidi Bel Abbès,Ouest,2019-11-01
+CUS0158,Customer_0158,Small Retailer,Traditional Retail,REG010,Béjaïa,Centre,2022-07-08
+CUS0159,Customer_0159,Supermarket,Modern Trade,REG020,Boumerdès,Centre,2022-01-10
+CUS0160,Customer_0160,Distributor,Wholesale,REG001,Alger,Centre,2021-02-18
+CUS0161,Customer_0161,Distributor,Wholesale,REG003,Constantine,Est,2021-03-09
+CUS0162,Customer_0162,Distributor,Wholesale,REG006,Tizi Ouzou,Centre,2021-04-26
+CUS0163,Customer_0163,Small Retailer,Traditional Retail,REG024,Tipaza,Centre,2019-07-09
+CUS0164,Customer_0164,Distributor,Wholesale,REG007,Annaba,Est,2021-02-07
+CUS0165,Customer_0165,Online Customer,E-commerce,REG005,Blida,Centre,2019-06-13
+CUS0166,Customer_0166,Distributor,Wholesale,REG015,Chlef,Ouest,2020-07-30
+CUS0167,Customer_0167,Small Retailer,Traditional Retail,REG017,Sidi Bel Abbès,Ouest,2019-01-03
+CUS0168,Customer_0168,Small Retailer,Traditional Retail,REG021,El Oued,Sud,2020-01-26
+CUS0169,Customer_0169,Supermarket,Modern Trade,REG003,Constantine,Est,2021-11-25
+CUS0170,Customer_0170,Online Customer,E-commerce,REG007,Annaba,Est,2021-03-22
+CUS0171,Customer_0171,Small Retailer,Traditional Retail,REG018,Skikda,Est,2017-10-28
+CUS0172,Customer_0172,Distributor,Wholesale,REG004,Sétif,Est,2023-08-28
+CUS0173,Customer_0173,Small Retailer,Traditional Retail,REG009,Tlemcen,Ouest,2022-11-26
+CUS0174,Customer_0174,Corporate Client,Corporate / B2B,REG014,Ghardaïa,Sud,2020-06-18
+CUS0175,Customer_0175,Supermarket,Modern Trade,REG024,Tipaza,Centre,2023-07-10
+CUS0176,Customer_0176,Distributor,Wholesale,REG001,Alger,Centre,2018-09-21
+CUS0177,Customer_0177,Distributor,Wholesale,REG012,Ouargla,Sud,2022-12-27
+CUS0178,Customer_0178,Small Retailer,Traditional Retail,REG009,Tlemcen,Ouest,2022-02-08
+CUS0179,Customer_0179,Small Retailer,Traditional Retail,REG018,Skikda,Est,2019-12-10
+CUS0180,Customer_0180,Online Customer,E-commerce,REG013,Adrar,Sud,2019-03-29
+CUS0181,Customer_0181,Small Retailer,Traditional Retail,REG006,Tizi Ouzou,Centre,2022-02-11
+CUS0182,Customer_0182,Corporate Client,Corporate / B2B,REG024,Tipaza,Centre,2022-11-04
+CUS0183,Customer_0183,Distributor,Wholesale,REG003,Constantine,Est,2020-10-21
+CUS0184,Customer_0184,Small Retailer,Traditional Retail,REG012,Ouargla,Sud,2019-01-01
+CUS0185,Customer_0185,Distributor,Wholesale,REG020,Boumerdès,Centre,2019-09-01
+CUS0186,Customer_0186,Small Retailer,Traditional Retail,REG015,Chlef,Ouest,2022-07-10
+CUS0187,Customer_0187,Supermarket,Modern Trade,REG003,Constantine,Est,2017-03-30
+CUS0188,Customer_0188,Corporate Client,Corporate / B2B,REG001,Alger,Centre,2018-09-23
+CUS0189,Customer_0189,Small Retailer,Traditional Retail,REG019,Médéa,Centre,2019-03-19
+CUS0190,Customer_0190,Supermarket,Modern Trade,REG011,Biskra,Sud,2019-11-21
+CUS0191,Customer_0191,Distributor,Wholesale,REG017,Sidi Bel Abbès,Ouest,2020-03-03
+CUS0192,Customer_0192,Small Retailer,Traditional Retail,REG019,Médéa,Centre,2022-04-21
+CUS0193,Customer_0193,Online Customer,E-commerce,REG002,Oran,Ouest,2018-11-02
+CUS0194,Customer_0194,Supermarket,Modern Trade,REG014,Ghardaïa,Sud,2023-06-22
+CUS0195,Customer_0195,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2023-08-22
+CUS0196,Customer_0196,Small Retailer,Traditional Retail,REG005,Blida,Centre,2023-06-26
+CUS0197,Customer_0197,Corporate Client,Corporate / B2B,REG003,Constantine,Est,2018-05-11
+CUS0198,Customer_0198,Online Customer,E-commerce,REG012,Ouargla,Sud,2021-09-01
+CUS0199,Customer_0199,Small Retailer,Traditional Retail,REG008,Batna,Est,2023-07-31
+CUS0200,Customer_0200,Distributor,Wholesale,REG008,Batna,Est,2021-08-03
+CUS0201,Customer_0201,Small Retailer,Traditional Retail,REG019,Médéa,Centre,2018-06-21
+CUS0202,Customer_0202,Distributor,Wholesale,REG019,Médéa,Centre,2021-03-14
+CUS0203,Customer_0203,Corporate Client,Corporate / B2B,REG002,Oran,Ouest,2018-06-02
+CUS0204,Customer_0204,Small Retailer,Traditional Retail,REG017,Sidi Bel Abbès,Ouest,2023-08-03
+CUS0205,Customer_0205,Supermarket,Modern Trade,REG005,Blida,Centre,2019-03-27
+CUS0206,Customer_0206,Online Customer,E-commerce,REG004,Sétif,Est,2018-09-05
+CUS0207,Customer_0207,Distributor,Wholesale,REG001,Alger,Centre,2017-06-12
+CUS0208,Customer_0208,Online Customer,E-commerce,REG001,Alger,Centre,2017-04-15
+CUS0209,Customer_0209,Corporate Client,Corporate / B2B,REG001,Alger,Centre,2020-05-05
+CUS0210,Customer_0210,Small Retailer,Traditional Retail,REG011,Biskra,Sud,2021-02-23
+CUS0211,Customer_0211,Small Retailer,Traditional Retail,REG003,Constantine,Est,2020-02-19
+CUS0212,Customer_0212,Small Retailer,Traditional Retail,REG017,Sidi Bel Abbès,Ouest,2017-07-06
+CUS0213,Customer_0213,Small Retailer,Traditional Retail,REG014,Ghardaïa,Sud,2018-12-03
+CUS0214,Customer_0214,Online Customer,E-commerce,REG024,Tipaza,Centre,2020-01-20
+CUS0215,Customer_0215,Small Retailer,Traditional Retail,REG003,Constantine,Est,2022-09-09
+CUS0216,Customer_0216,Supermarket,Modern Trade,REG009,Tlemcen,Ouest,2019-09-16
+CUS0217,Customer_0217,Supermarket,Modern Trade,REG020,Boumerdès,Centre,2018-03-29
+CUS0218,Customer_0218,Supermarket,Modern Trade,REG005,Blida,Centre,2019-08-06
+CUS0219,Customer_0219,Supermarket,Modern Trade,REG003,Constantine,Est,2022-06-11
+CUS0220,Customer_0220,Small Retailer,Traditional Retail,REG004,Sétif,Est,2017-07-23
+CUS0221,Customer_0221,Distributor,Wholesale,REG017,Sidi Bel Abbès,Ouest,2018-08-09
+CUS0222,Customer_0222,Small Retailer,Traditional Retail,REG009,Tlemcen,Ouest,2017-08-25
+CUS0223,Customer_0223,Distributor,Wholesale,REG019,Médéa,Centre,2017-04-22
+CUS0224,Customer_0224,Small Retailer,Traditional Retail,REG001,Alger,Centre,2022-07-26
+CUS0225,Customer_0225,Supermarket,Modern Trade,REG002,Oran,Ouest,2021-11-30
+CUS0226,Customer_0226,Small Retailer,Traditional Retail,REG008,Batna,Est,2022-02-12
+CUS0227,Customer_0227,Small Retailer,Traditional Retail,REG008,Batna,Est,2019-06-29
+CUS0228,Customer_0228,Distributor,Wholesale,REG003,Constantine,Est,2018-12-30
+CUS0229,Customer_0229,Online Customer,E-commerce,REG011,Biskra,Sud,2018-03-05
+CUS0230,Customer_0230,Small Retailer,Traditional Retail,REG023,Mascara,Ouest,2017-09-15
+CUS0231,Customer_0231,Small Retailer,Traditional Retail,REG017,Sidi Bel Abbès,Ouest,2017-11-17
+CUS0232,Customer_0232,Small Retailer,Traditional Retail,REG018,Skikda,Est,2020-10-08
+CUS0233,Customer_0233,Small Retailer,Traditional Retail,REG019,Médéa,Centre,2017-08-06
+CUS0234,Customer_0234,Distributor,Wholesale,REG007,Annaba,Est,2021-09-18
+CUS0235,Customer_0235,Distributor,Wholesale,REG021,El Oued,Sud,2023-08-16
+CUS0236,Customer_0236,Supermarket,Modern Trade,REG021,El Oued,Sud,2019-11-24
+CUS0237,Customer_0237,Supermarket,Modern Trade,REG024,Tipaza,Centre,2021-01-05
+CUS0238,Customer_0238,Small Retailer,Traditional Retail,REG001,Alger,Centre,2018-02-11
+CUS0239,Customer_0239,Online Customer,E-commerce,REG013,Adrar,Sud,2019-04-09
+CUS0240,Customer_0240,Supermarket,Modern Trade,REG008,Batna,Est,2018-07-01
+CUS0241,Customer_0241,Supermarket,Modern Trade,REG004,Sétif,Est,2022-09-30
+CUS0242,Customer_0242,Online Customer,E-commerce,REG023,Mascara,Ouest,2022-04-19
+CUS0243,Customer_0243,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2017-04-10
+CUS0244,Customer_0244,Small Retailer,Traditional Retail,REG019,Médéa,Centre,2017-11-08
+CUS0245,Customer_0245,Small Retailer,Traditional Retail,REG001,Alger,Centre,2020-06-04
+CUS0246,Customer_0246,Small Retailer,Traditional Retail,REG017,Sidi Bel Abbès,Ouest,2017-05-01
+CUS0247,Customer_0247,Small Retailer,Traditional Retail,REG006,Tizi Ouzou,Centre,2018-11-01
+CUS0248,Customer_0248,Online Customer,E-commerce,REG011,Biskra,Sud,2017-10-08
+CUS0249,Customer_0249,Supermarket,Modern Trade,REG023,Mascara,Ouest,2022-10-29
+CUS0250,Customer_0250,Small Retailer,Traditional Retail,REG005,Blida,Centre,2018-09-07
+CUS0251,Customer_0251,Distributor,Wholesale,REG024,Tipaza,Centre,2019-02-20
+CUS0252,Customer_0252,Supermarket,Modern Trade,REG022,Mila,Est,2020-06-01
+CUS0253,Customer_0253,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2021-04-11
+CUS0254,Customer_0254,Small Retailer,Traditional Retail,REG011,Biskra,Sud,2022-07-03
+CUS0255,Customer_0255,Supermarket,Modern Trade,REG007,Annaba,Est,2018-05-09
+CUS0256,Customer_0256,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2021-12-17
+CUS0257,Customer_0257,Corporate Client,Corporate / B2B,REG001,Alger,Centre,2017-11-24
+CUS0258,Customer_0258,Corporate Client,Corporate / B2B,REG018,Skikda,Est,2021-09-14
+CUS0259,Customer_0259,Small Retailer,Traditional Retail,REG022,Mila,Est,2018-07-24
+CUS0260,Customer_0260,Supermarket,Modern Trade,REG016,Mostaganem,Ouest,2022-01-09
+CUS0261,Customer_0261,Small Retailer,Traditional Retail,REG013,Adrar,Sud,2022-03-15
+CUS0262,Customer_0262,Small Retailer,Traditional Retail,REG016,Mostaganem,Ouest,2021-09-24
+CUS0263,Customer_0263,Distributor,Wholesale,REG002,Oran,Ouest,2023-01-24
+CUS0264,Customer_0264,Supermarket,Modern Trade,REG023,Mascara,Ouest,2019-12-03
+CUS0265,Customer_0265,Distributor,Wholesale,REG019,Médéa,Centre,2019-02-12
+CUS0266,Customer_0266,Distributor,Wholesale,REG016,Mostaganem,Ouest,2019-04-24
+CUS0267,Customer_0267,Distributor,Wholesale,REG010,Béjaïa,Centre,2018-10-29
+CUS0268,Customer_0268,Corporate Client,Corporate / B2B,REG010,Béjaïa,Centre,2020-09-24
+CUS0269,Customer_0269,Supermarket,Modern Trade,REG002,Oran,Ouest,2017-11-17
+CUS0270,Customer_0270,Corporate Client,Corporate / B2B,REG016,Mostaganem,Ouest,2018-07-28
+CUS0271,Customer_0271,Supermarket,Modern Trade,REG002,Oran,Ouest,2021-06-12
+CUS0272,Customer_0272,Small Retailer,Traditional Retail,REG013,Adrar,Sud,2019-12-05
+CUS0273,Customer_0273,Distributor,Wholesale,REG016,Mostaganem,Ouest,2021-04-24
+CUS0274,Customer_0274,Supermarket,Modern Trade,REG014,Ghardaïa,Sud,2019-12-17
+CUS0275,Customer_0275,Small Retailer,Traditional Retail,REG010,Béjaïa,Centre,2022-12-24
+CUS0276,Customer_0276,Distributor,Wholesale,REG001,Alger,Centre,2020-12-30
+CUS0277,Customer_0277,Distributor,Wholesale,REG016,Mostaganem,Ouest,2018-12-20
+CUS0278,Customer_0278,Supermarket,Modern Trade,REG019,Médéa,Centre,2020-10-04
+CUS0279,Customer_0279,Supermarket,Modern Trade,REG002,Oran,Ouest,2020-09-03
+CUS0280,Customer_0280,Corporate Client,Corporate / B2B,REG015,Chlef,Ouest,2023-03-21
+CUS0281,Customer_0281,Distributor,Wholesale,REG002,Oran,Ouest,2021-08-03
+CUS0282,Customer_0282,Small Retailer,Traditional Retail,REG015,Chlef,Ouest,2018-02-16
+CUS0283,Customer_0283,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2021-04-06
+CUS0284,Customer_0284,Distributor,Wholesale,REG001,Alger,Centre,2022-05-26
+CUS0285,Customer_0285,Small Retailer,Traditional Retail,REG015,Chlef,Ouest,2020-11-19
+CUS0286,Customer_0286,Small Retailer,Traditional Retail,REG015,Chlef,Ouest,2023-05-25
+CUS0287,Customer_0287,Distributor,Wholesale,REG011,Biskra,Sud,2023-09-04
+CUS0288,Customer_0288,Distributor,Wholesale,REG005,Blida,Centre,2017-08-27
+CUS0289,Customer_0289,Small Retailer,Traditional Retail,REG001,Alger,Centre,2022-05-10
+CUS0290,Customer_0290,Small Retailer,Traditional Retail,REG024,Tipaza,Centre,2021-06-18
+CUS0291,Customer_0291,Supermarket,Modern Trade,REG009,Tlemcen,Ouest,2021-10-24
+CUS0292,Customer_0292,Distributor,Wholesale,REG002,Oran,Ouest,2020-08-20
+CUS0293,Customer_0293,Small Retailer,Traditional Retail,REG006,Tizi Ouzou,Centre,2022-07-15
+CUS0294,Customer_0294,Corporate Client,Corporate / B2B,REG016,Mostaganem,Ouest,2021-01-17
+CUS0295,Customer_0295,Small Retailer,Traditional Retail,REG004,Sétif,Est,2023-04-19
+CUS0296,Customer_0296,Online Customer,E-commerce,REG012,Ouargla,Sud,2018-05-02
+CUS0297,Customer_0297,Corporate Client,Corporate / B2B,REG014,Ghardaïa,Sud,2017-11-22
+CUS0298,Customer_0298,Distributor,Wholesale,REG006,Tizi Ouzou,Centre,2021-07-19
+CUS0299,Customer_0299,Supermarket,Modern Trade,REG003,Constantine,Est,2018-02-04
+CUS0300,Customer_0300,Distributor,Wholesale,REG002,Oran,Ouest,2018-09-04
+CUS0301,Customer_0301,Small Retailer,Traditional Retail,REG019,Médéa,Centre,2018-08-20
+CUS0302,Customer_0302,Small Retailer,Traditional Retail,REG017,Sidi Bel Abbès,Ouest,2022-05-05
+CUS0303,Customer_0303,Corporate Client,Corporate / B2B,REG007,Annaba,Est,2020-01-30
+CUS0304,Customer_0304,Supermarket,Modern Trade,REG007,Annaba,Est,2021-11-29
+CUS0305,Customer_0305,Small Retailer,Traditional Retail,REG008,Batna,Est,2022-02-03
+CUS0306,Customer_0306,Supermarket,Modern Trade,REG015,Chlef,Ouest,2022-01-31
+CUS0307,Customer_0307,Small Retailer,Traditional Retail,REG017,Sidi Bel Abbès,Ouest,2020-07-15
+CUS0308,Customer_0308,Small Retailer,Traditional Retail,REG003,Constantine,Est,2019-05-28
+CUS0309,Customer_0309,Corporate Client,Corporate / B2B,REG013,Adrar,Sud,2019-12-02
+CUS0310,Customer_0310,Small Retailer,Traditional Retail,REG001,Alger,Centre,2020-06-07
+CUS0311,Customer_0311,Small Retailer,Traditional Retail,REG004,Sétif,Est,2023-02-06
+CUS0312,Customer_0312,Small Retailer,Traditional Retail,REG004,Sétif,Est,2018-04-28
+CUS0313,Customer_0313,Online Customer,E-commerce,REG007,Annaba,Est,2019-07-07
+CUS0314,Customer_0314,Online Customer,E-commerce,REG002,Oran,Ouest,2019-05-05
+CUS0315,Customer_0315,Corporate Client,Corporate / B2B,REG001,Alger,Centre,2019-10-30
+CUS0316,Customer_0316,Small Retailer,Traditional Retail,REG005,Blida,Centre,2018-05-02
+CUS0317,Customer_0317,Corporate Client,Corporate / B2B,REG005,Blida,Centre,2018-05-11
+CUS0318,Customer_0318,Supermarket,Modern Trade,REG016,Mostaganem,Ouest,2019-09-29
+CUS0319,Customer_0319,Corporate Client,Corporate / B2B,REG010,Béjaïa,Centre,2019-11-14
+CUS0320,Customer_0320,Online Customer,E-commerce,REG019,Médéa,Centre,2017-11-04
+CUS0321,Customer_0321,Corporate Client,Corporate / B2B,REG016,Mostaganem,Ouest,2020-10-23
+CUS0322,Customer_0322,Distributor,Wholesale,REG002,Oran,Ouest,2017-05-25
+CUS0323,Customer_0323,Corporate Client,Corporate / B2B,REG008,Batna,Est,2022-10-15
+CUS0324,Customer_0324,Small Retailer,Traditional Retail,REG024,Tipaza,Centre,2017-10-16
+CUS0325,Customer_0325,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2017-05-03
+CUS0326,Customer_0326,Supermarket,Modern Trade,REG014,Ghardaïa,Sud,2019-03-21
+CUS0327,Customer_0327,Corporate Client,Corporate / B2B,REG002,Oran,Ouest,2018-02-11
+CUS0328,Customer_0328,Distributor,Wholesale,REG001,Alger,Centre,2022-05-23
+CUS0329,Customer_0329,Small Retailer,Traditional Retail,REG011,Biskra,Sud,2021-07-03
+CUS0330,Customer_0330,Distributor,Wholesale,REG002,Oran,Ouest,2020-11-17
+CUS0331,Customer_0331,Supermarket,Modern Trade,REG013,Adrar,Sud,2018-08-17
+CUS0332,Customer_0332,Distributor,Wholesale,REG007,Annaba,Est,2022-03-25
+CUS0333,Customer_0333,Supermarket,Modern Trade,REG001,Alger,Centre,2018-06-02
+CUS0334,Customer_0334,Corporate Client,Corporate / B2B,REG005,Blida,Centre,2017-07-26
+CUS0335,Customer_0335,Small Retailer,Traditional Retail,REG017,Sidi Bel Abbès,Ouest,2017-02-28
+CUS0336,Customer_0336,Supermarket,Modern Trade,REG020,Boumerdès,Centre,2020-11-06
+CUS0337,Customer_0337,Supermarket,Modern Trade,REG016,Mostaganem,Ouest,2017-03-15
+CUS0338,Customer_0338,Distributor,Wholesale,REG002,Oran,Ouest,2021-09-12
+CUS0339,Customer_0339,Supermarket,Modern Trade,REG003,Constantine,Est,2018-01-27
+CUS0340,Customer_0340,Supermarket,Modern Trade,REG016,Mostaganem,Ouest,2018-01-19
+CUS0341,Customer_0341,Supermarket,Modern Trade,REG001,Alger,Centre,2018-05-21
+CUS0342,Customer_0342,Supermarket,Modern Trade,REG004,Sétif,Est,2017-08-11
+CUS0343,Customer_0343,Distributor,Wholesale,REG002,Oran,Ouest,2017-03-12
+CUS0344,Customer_0344,Online Customer,E-commerce,REG006,Tizi Ouzou,Centre,2022-12-31
+CUS0345,Customer_0345,Small Retailer,Traditional Retail,REG003,Constantine,Est,2023-10-26
+CUS0346,Customer_0346,Online Customer,E-commerce,REG004,Sétif,Est,2017-10-13
+CUS0347,Customer_0347,Small Retailer,Traditional Retail,REG004,Sétif,Est,2021-05-12
+CUS0348,Customer_0348,Corporate Client,Corporate / B2B,REG006,Tizi Ouzou,Centre,2020-10-01
+CUS0349,Customer_0349,Supermarket,Modern Trade,REG009,Tlemcen,Ouest,2017-03-05
+CUS0350,Customer_0350,Online Customer,E-commerce,REG005,Blida,Centre,2023-02-17
+CUS0351,Customer_0351,Small Retailer,Traditional Retail,REG021,El Oued,Sud,2017-08-18
+CUS0352,Customer_0352,Small Retailer,Traditional Retail,REG003,Constantine,Est,2022-02-28
+CUS0353,Customer_0353,Online Customer,E-commerce,REG016,Mostaganem,Ouest,2022-02-28
+CUS0354,Customer_0354,Distributor,Wholesale,REG007,Annaba,Est,2018-12-17
+CUS0355,Customer_0355,Small Retailer,Traditional Retail,REG020,Boumerdès,Centre,2018-07-21
+CUS0356,Customer_0356,Corporate Client,Corporate / B2B,REG008,Batna,Est,2022-04-07
+CUS0357,Customer_0357,Small Retailer,Traditional Retail,REG008,Batna,Est,2022-01-02
+CUS0358,Customer_0358,Small Retailer,Traditional Retail,REG012,Ouargla,Sud,2020-10-03
+CUS0359,Customer_0359,Distributor,Wholesale,REG024,Tipaza,Centre,2019-07-26
+CUS0360,Customer_0360,Small Retailer,Traditional Retail,REG001,Alger,Centre,2018-07-12
+CUS0361,Customer_0361,Small Retailer,Traditional Retail,REG021,El Oued,Sud,2023-03-21
+CUS0362,Customer_0362,Online Customer,E-commerce,REG003,Constantine,Est,2020-01-07
+CUS0363,Customer_0363,Small Retailer,Traditional Retail,REG022,Mila,Est,2019-12-15
+CUS0364,Customer_0364,Distributor,Wholesale,REG021,El Oued,Sud,2020-06-01
+CUS0365,Customer_0365,Corporate Client,Corporate / B2B,REG018,Skikda,Est,2018-11-07
+CUS0366,Customer_0366,Distributor,Wholesale,REG002,Oran,Ouest,2020-06-09
+CUS0367,Customer_0367,Small Retailer,Traditional Retail,REG002,Oran,Ouest,2019-02-21
+CUS0368,Customer_0368,Distributor,Wholesale,REG021,El Oued,Sud,2022-11-30
+CUS0369,Customer_0369,Distributor,Wholesale,REG016,Mostaganem,Ouest,2021-05-21
+CUS0370,Customer_0370,Online Customer,E-commerce,REG005,Blida,Centre,2019-04-03
+CUS0371,Customer_0371,Small Retailer,Traditional Retail,REG019,Médéa,Centre,2023-01-18
+CUS0372,Customer_0372,Distributor,Wholesale,REG002,Oran,Ouest,2020-11-08
+CUS0373,Customer_0373,Small Retailer,Traditional Retail,REG005,Blida,Centre,2020-11-27
+CUS0374,Customer_0374,Online Customer,E-commerce,REG003,Constantine,Est,2023-07-02
+CUS0375,Customer_0375,Small Retailer,Traditional Retail,REG024,Tipaza,Centre,2022-02-01
+CUS0376,Customer_0376,Distributor,Wholesale,REG012,Ouargla,Sud,2018-07-07
+CUS0377,Customer_0377,Supermarket,Modern Trade,REG003,Constantine,Est,2022-05-19
+CUS0378,Customer_0378,Small Retailer,Traditional Retail,REG001,Alger,Centre,2018-04-23
+CUS0379,Customer_0379,Online Customer,E-commerce,REG020,Boumerdès,Centre,2018-12-11
+CUS0380,Customer_0380,Small Retailer,Traditional Retail,REG013,Adrar,Sud,2022-01-26
+CUS0381,Customer_0381,Distributor,Wholesale,REG014,Ghardaïa,Sud,2020-01-25
+CUS0382,Customer_0382,Supermarket,Modern Trade,REG007,Annaba,Est,2022-06-20
+CUS0383,Customer_0383,Supermarket,Modern Trade,REG009,Tlemcen,Ouest,2019-07-21
+CUS0384,Customer_0384,Supermarket,Modern Trade,REG018,Skikda,Est,2018-08-16
+CUS0385,Customer_0385,Distributor,Wholesale,REG001,Alger,Centre,2023-06-02
+CUS0386,Customer_0386,Small Retailer,Traditional Retail,REG024,Tipaza,Centre,2023-08-12
+CUS0387,Customer_0387,Online Customer,E-commerce,REG024,Tipaza,Centre,2020-04-13
+CUS0388,Customer_0388,Small Retailer,Traditional Retail,REG018,Skikda,Est,2019-04-18
+CUS0389,Customer_0389,Small Retailer,Traditional Retail,REG019,Médéa,Centre,2022-10-01
+CUS0390,Customer_0390,Small Retailer,Traditional Retail,REG003,Constantine,Est,2023-01-21
+CUS0391,Customer_0391,Distributor,Wholesale,REG001,Alger,Centre,2017-12-27
+CUS0392,Customer_0392,Small Retailer,Traditional Retail,REG019,Médéa,Centre,2017-04-26
+CUS0393,Customer_0393,Small Retailer,Traditional Retail,REG016,Mostaganem,Ouest,2023-08-27
+CUS0394,Customer_0394,Corporate Client,Corporate / B2B,REG020,Boumerdès,Centre,2019-05-26
+CUS0395,Customer_0395,Small Retailer,Traditional Retail,REG021,El Oued,Sud,2021-12-08
+CUS0396,Customer_0396,Online Customer,E-commerce,REG009,Tlemcen,Ouest,2019-03-15
+CUS0397,Customer_0397,Small Retailer,Traditional Retail,REG007,Annaba,Est,2022-06-27
+CUS0398,Customer_0398,Supermarket,Modern Trade,REG020,Boumerdès,Centre,2020-02-23
+CUS0399,Customer_0399,Small Retailer,Traditional Retail,REG004,Sétif,Est,2018-03-29
+CUS0400,Customer_0400,Small Retailer,Traditional Retail,REG009,Tlemcen,Ouest,2020-12-09
+CUS0401,Customer_0401,Corporate Client,Corporate / B2B,REG019,Médéa,Centre,2021-01-05
+CUS0402,Customer_0402,Supermarket,Modern Trade,REG009,Tlemcen,Ouest,2017-04-28
+CUS0403,Customer_0403,Supermarket,Modern Trade,REG021,El Oued,Sud,2022-05-25
+CUS0404,Customer_0404,Corporate Client,Corporate / B2B,REG011,Biskra,Sud,2022-09-23
+CUS0405,Customer_0405,Distributor,Wholesale,REG011,Biskra,Sud,2018-11-17
+CUS0406,Customer_0406,Distributor,Wholesale,REG017,Sidi Bel Abbès,Ouest,2018-10-13
+CUS0407,Customer_0407,Small Retailer,Traditional Retail,REG009,Tlemcen,Ouest,2019-12-04
+CUS0408,Customer_0408,Corporate Client,Corporate / B2B,REG017,Sidi Bel Abbès,Ouest,2019-09-09
+CUS0409,Customer_0409,Distributor,Wholesale,REG023,Mascara,Ouest,2020-01-18
+CUS0410,Customer_0410,Distributor,Wholesale,REG008,Batna,Est,2017-08-24
+CUS0411,Customer_0411,Supermarket,Modern Trade,REG004,Sétif,Est,2021-09-14
+CUS0412,Customer_0412,Corporate Client,Corporate / B2B,REG011,Biskra,Sud,2019-10-04
+CUS0413,Customer_0413,Corporate Client,Corporate / B2B,REG004,Sétif,Est,2017-12-23
+CUS0414,Customer_0414,Distributor,Wholesale,REG008,Batna,Est,2023-06-14
+CUS0415,Customer_0415,Small Retailer,Traditional Retail,REG011,Biskra,Sud,2018-10-12
+CUS0416,Customer_0416,Supermarket,Modern Trade,REG011,Biskra,Sud,2018-02-05
+CUS0417,Customer_0417,Small Retailer,Traditional Retail,REG001,Alger,Centre,2022-04-27
+CUS0418,Customer_0418,Small Retailer,Traditional Retail,REG019,Médéa,Centre,2018-10-29
+CUS0419,Customer_0419,Distributor,Wholesale,REG018,Skikda,Est,2022-12-20
+CUS0420,Customer_0420,Small Retailer,Traditional Retail,REG006,Tizi Ouzou,Centre,2017-08-05

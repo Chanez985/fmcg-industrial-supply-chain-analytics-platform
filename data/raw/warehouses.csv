@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,region_group
+WH001,Central Warehouse,Centre
+WH002,West Distribution Center,Ouest
+WH003,East Distribution Center,Est
+WH004,South Logistics Hub,Sud
+WH005,E-commerce Fulfillment Center,Centre

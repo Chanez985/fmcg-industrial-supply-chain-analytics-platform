@@ -1,0 +1,37 @@
+KPI,Value
+Total Orders,52000
+Total Revenue,4806058513.92
+Net Revenue After Returns,4748424952.2
+Total Gross Margin After Returns,1246623537.65
+Gross Margin Rate (%),26.25
+Total Quantity Ordered,2637371
+Total Quantity Delivered,2567359
+Delivery Fulfillment Rate (%),97.35
+Average Order Value,92424.2
+Average Net Order Value,91315.86
+Stockout Orders,3399
+Stockout Order Rate (%),6.54
+Estimated Lost Sales Revenue,107039993.66
+Late Delivery Orders,24474
+Late Delivery Rate (%),47.07
+Very Late Delivery Orders,4684
+Very Late Delivery Rate (%),9.01
+Return Orders,1762
+Return Order Rate (%),3.39
+Total Return Amount,57633562.27
+Negative Margin Orders,597
+Negative Margin Rate (%),1.15
+High Value Orders,5200
+Inventory Stockout Records,20
+Inventory Stockout Rate (%),0.93
+Inventory Overstock Records,676
+Inventory Overstock Rate (%),31.3
+Total Ending Stock Value,8138613658.8
+High Defect Production Records,237
+High Defect Production Rate (%),10.97
+Average Production Utilization (%),76.47
+Average Production Attainment (%),94.72
+Top Wilaya by Net Revenue,Oran
+Top Product Category by Net Revenue,Home Appliances
+Top Sales Channel by Net Revenue,Wholesale
+Top Business Line by Net Revenue,Industrial / Electronics

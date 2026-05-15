@@ -1,0 +1,7 @@
+stockout_risk_level,Records,Ending_Stock_Value,Average_Coverage_Days,Records_Share
+Critical Stockout Risk,20,321218.0,0.15,0.93
+Healthy Stock,881,2853859210.79,54.94,40.79
+High Stockout Risk,201,113056708.38,9.09,9.31
+Medium Stockout Risk,358,551236397.29,22.44,16.57
+Overstock Risk,676,4602344151.97,228.9,31.3
+Unknown,24,17795972.37,30.5,1.11

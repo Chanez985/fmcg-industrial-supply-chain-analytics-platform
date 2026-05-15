@@ -1,0 +1,4 @@
+production_performance_segment,Records,Planned_Units,Produced_Units,Average_Attainment_Rate,Average_Utilization_Rate,High_Defect_Records,Estimated_Defective_Units,Records_Share
+Above Plan,654,873402,907497,103.83,83.67,72,21962,30.28
+Below Plan,663,874792,748624,85.7,69.11,79,16818,30.69
+Near Plan,843,1293198,1225377,94.74,76.67,86,28371,39.03

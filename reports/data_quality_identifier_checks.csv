@@ -1,0 +1,9 @@
+Table,ID_Column,Rows,Unique_IDs,Duplicate_IDs,Missing_IDs
+products,product_id,180,180,0,0
+regions,region_id,24,24,0,0
+customers,customer_id,420,420,0,0
+warehouses,warehouse_id,5,5,0,0
+promotions,promotion_id,350,350,0,0
+sales_orders,order_id,52000,52000,0,0
+deliveries,delivery_id,52000,52000,0,0
+returns,return_id,1762,1762,0,0

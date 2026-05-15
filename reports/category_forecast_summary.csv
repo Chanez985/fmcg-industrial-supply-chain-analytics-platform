@@ -1,0 +1,15 @@
+business_line,product_category,Test_Days,Actual_Quantity,Predicted_Quantity,Mean_Absolute_Error,Average_Error_Percentage,Forecast_Bias,Forecast_Accuracy
+Industrial / Electronics,Telecom Devices,61,1467.0,1462.61,4.74,26.74,-4.39,99.7
+FMCG,Bottled Water,61,41949.0,42207.28,111.68,18.29,258.28,99.38
+FMCG,Sugar,61,43410.0,45304.66,72.51,11.5,1894.66,95.64
+Industrial / Electronics,Small Electronics,61,1396.0,1305.67,5.62,35.8,-90.33,93.53
+FMCG,Biscuits,61,25613.0,23800.88,76.18,20.7,-1812.12,92.92
+FMCG,Juice,61,28925.0,31203.6,73.13,21.24,2278.6,92.12
+Industrial / Electronics,IT Accessories,61,2365.0,2163.52,7.78,20.65,-201.48,91.48
+FMCG,Dairy Products,61,31572.0,34724.62,86.2,23.64,3152.62,90.01
+Industrial / Electronics,Smartphones,61,1428.0,1574.21,6.08,39.96,146.21,89.76
+FMCG,Pasta,61,18366.0,15966.27,73.48,24.79,-2399.73,86.93
+Industrial / Electronics,Home Appliances,61,1679.0,1928.47,7.44,50.55,249.47,85.14
+FMCG,Carbonated Drinks,61,16514.0,12960.74,90.52,43.23,-3553.26,78.48
+Industrial / Electronics,TV,61,1213.0,1506.13,6.54,96.15,293.13,75.83
+FMCG,Edible Oil,61,43404.0,56672.41,227.82,40.93,13268.41,69.43

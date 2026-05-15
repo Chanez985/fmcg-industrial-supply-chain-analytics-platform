@@ -1,0 +1,3 @@
+business_line,Orders,Quantity_Delivered,Revenue,Net_Revenue_After_Returns,Gross_Margin,Lost_Sales_Revenue,Stockout_Orders,Return_Orders,Late_Delivery_Orders,Gross_Margin_Rate,Stockout_Rate,Return_Rate,Late_Delivery_Rate
+FMCG,36962,2475593,517717571.05,514799777.55,180557082.61,14626485.21,2577,989,17373,35.07,6.97,2.68,47.0
+Industrial / Electronics,15038,91766,4288340942.87,4233625174.65,1066066455.04,92413508.45,822,773,7101,25.18,5.47,5.14,47.22

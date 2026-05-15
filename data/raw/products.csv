@@ -1,0 +1,181 @@
+product_id,product_name,business_line,product_category,brand,unit_cost,unit_price,shelf_life_days,production_lead_time_days,demand_score
+PRD0001,Edible Oil_0001,FMCG,Edible Oil,Brand_C,302.79,450.89,720.0,7,0.825
+PRD0002,Edible Oil_0002,FMCG,Edible Oil,Brand_D,446.33,680.61,720.0,21,1.476
+PRD0003,Biscuits_0003,FMCG,Biscuits,Brand_D,126.48,198.91,120.0,3,1.12
+PRD0004,Bottled Water_0004,FMCG,Bottled Water,Brand_F,27.55,53.99,365.0,21,0.993
+PRD0005,Home Appliances_0005,Industrial / Electronics,Home Appliances,Brand_E,62555.83,76632.37,,7,0.673
+PRD0006,Smartphones_0006,Industrial / Electronics,Smartphones,Brand_B,18608.62,23008.97,,5,1.073
+PRD0007,Edible Oil_0007,FMCG,Edible Oil,Brand_E,263.79,476.99,365.0,7,0.798
+PRD0008,Telecom Devices_0008,Industrial / Electronics,Telecom Devices,Brand_F,14088.09,18387.46,,5,0.64
+PRD0009,Edible Oil_0009,FMCG,Edible Oil,Brand_D,592.26,883.27,120.0,21,1.016
+PRD0010,Small Electronics_0010,Industrial / Electronics,Small Electronics,Brand_H,6850.52,11231.28,,15,0.56
+PRD0011,Edible Oil_0011,FMCG,Edible Oil,Brand_A,479.21,672.71,365.0,15,1.134
+PRD0012,Smartphones_0012,Industrial / Electronics,Smartphones,Brand_H,13311.22,19204.0,,7,0.616
+PRD0013,Biscuits_0013,FMCG,Biscuits,Brand_B,108.53,162.06,720.0,3,1.441
+PRD0014,Smartphones_0014,Industrial / Electronics,Smartphones,Brand_G,44400.57,65993.96,,21,0.351
+PRD0015,Bottled Water_0015,FMCG,Bottled Water,Brand_E,36.7,65.48,180.0,21,1.078
+PRD0016,IT Accessories_0016,Industrial / Electronics,IT Accessories,Brand_A,8180.57,10629.46,,5,0.695
+PRD0017,Edible Oil_0017,FMCG,Edible Oil,Brand_H,321.31,460.95,90.0,10,0.951
+PRD0018,IT Accessories_0018,Industrial / Electronics,IT Accessories,Brand_G,6620.36,10269.33,,7,1.054
+PRD0019,Telecom Devices_0019,Industrial / Electronics,Telecom Devices,Brand_F,47439.35,60992.77,,10,0.807
+PRD0020,Telecom Devices_0020,Industrial / Electronics,Telecom Devices,Brand_G,25212.62,31741.07,,10,0.559
+PRD0021,Sugar_0021,FMCG,Sugar,Brand_A,67.18,122.11,90.0,7,1.354
+PRD0022,Biscuits_0022,FMCG,Biscuits,Brand_D,81.76,134.77,90.0,7,0.796
+PRD0023,Biscuits_0023,FMCG,Biscuits,Brand_D,81.34,138.13,90.0,21,0.903
+PRD0024,Home Appliances_0024,Industrial / Electronics,Home Appliances,Brand_A,43483.12,65618.57,,5,0.33
+PRD0025,Sugar_0025,FMCG,Sugar,Brand_B,65.44,113.64,90.0,15,0.892
+PRD0026,Biscuits_0026,FMCG,Biscuits,Brand_A,86.62,137.41,180.0,21,0.996
+PRD0027,Dairy Products_0027,FMCG,Dairy Products,Brand_C,145.18,247.02,90.0,21,0.821
+PRD0028,Home Appliances_0028,Industrial / Electronics,Home Appliances,Brand_C,78479.86,104770.55,,7,0.313
+PRD0029,Pasta_0029,FMCG,Pasta,Brand_C,78.01,119.64,120.0,10,1.37
+PRD0030,TV_0030,Industrial / Electronics,TV,Brand_D,134083.37,169080.57,,5,0.506
+PRD0031,Telecom Devices_0031,Industrial / Electronics,Telecom Devices,Brand_D,24946.05,38190.08,,15,0.374
+PRD0032,Home Appliances_0032,Industrial / Electronics,Home Appliances,Brand_H,33382.03,50475.46,,7,0.86
+PRD0033,Small Electronics_0033,Industrial / Electronics,Small Electronics,Brand_H,26503.12,35754.77,,10,0.367
+PRD0034,Telecom Devices_0034,Industrial / Electronics,Telecom Devices,Brand_A,28025.59,41099.14,,15,1.052
+PRD0035,Sugar_0035,FMCG,Sugar,Brand_A,111.11,170.36,720.0,10,0.879
+PRD0036,Edible Oil_0036,FMCG,Edible Oil,Brand_A,260.32,448.35,180.0,10,1.226
+PRD0037,Sugar_0037,FMCG,Sugar,Brand_H,77.06,139.17,720.0,7,1.089
+PRD0038,Edible Oil_0038,FMCG,Edible Oil,Brand_E,392.73,626.45,90.0,7,0.856
+PRD0039,Biscuits_0039,FMCG,Biscuits,Brand_F,81.04,150.37,365.0,15,1.076
+PRD0040,Telecom Devices_0040,Industrial / Electronics,Telecom Devices,Brand_E,7142.39,8881.03,,7,0.643
+PRD0041,Telecom Devices_0041,Industrial / Electronics,Telecom Devices,Brand_H,16969.85,24783.59,,7,0.981
+PRD0042,Carbonated Drinks_0042,FMCG,Carbonated Drinks,Brand_H,68.21,99.47,180.0,5,1.156
+PRD0043,Sugar_0043,FMCG,Sugar,Brand_A,83.08,149.45,120.0,3,1.402
+PRD0044,Sugar_0044,FMCG,Sugar,Brand_A,84.43,149.54,120.0,15,1.348
+PRD0045,Pasta_0045,FMCG,Pasta,Brand_F,118.41,175.26,90.0,21,0.757
+PRD0046,Telecom Devices_0046,Industrial / Electronics,Telecom Devices,Brand_C,28551.76,40995.3,,3,0.838
+PRD0047,Sugar_0047,FMCG,Sugar,Brand_F,89.15,141.52,90.0,21,0.73
+PRD0048,Edible Oil_0048,FMCG,Edible Oil,Brand_G,426.56,637.23,365.0,10,1.472
+PRD0049,Telecom Devices_0049,Industrial / Electronics,Telecom Devices,Brand_H,23707.79,31447.17,,15,0.411
+PRD0050,TV_0050,Industrial / Electronics,TV,Brand_D,63412.4,81828.69,,5,0.517
+PRD0051,Edible Oil_0051,FMCG,Edible Oil,Brand_A,233.72,451.38,90.0,5,1.251
+PRD0052,TV_0052,Industrial / Electronics,TV,Brand_E,43302.38,69769.17,,15,0.446
+PRD0053,IT Accessories_0053,Industrial / Electronics,IT Accessories,Brand_G,9816.22,13596.67,,7,0.789
+PRD0054,Biscuits_0054,FMCG,Biscuits,Brand_E,43.28,82.21,720.0,3,0.793
+PRD0055,Sugar_0055,FMCG,Sugar,Brand_E,113.25,187.4,120.0,10,1.311
+PRD0056,Sugar_0056,FMCG,Sugar,Brand_D,92.66,181.48,720.0,5,1.409
+PRD0057,TV_0057,Industrial / Electronics,TV,Brand_H,77364.64,107650.78,,5,0.847
+PRD0058,Biscuits_0058,FMCG,Biscuits,Brand_D,100.82,149.1,365.0,3,1.011
+PRD0059,Bottled Water_0059,FMCG,Bottled Water,Brand_B,50.53,79.24,90.0,7,1.469
+PRD0060,Edible Oil_0060,FMCG,Edible Oil,Brand_C,272.86,468.02,720.0,3,0.776
+PRD0061,IT Accessories_0061,Industrial / Electronics,IT Accessories,Brand_A,9315.16,15393.91,,10,0.952
+PRD0062,TV_0062,Industrial / Electronics,TV,Brand_E,100079.53,126196.71,,15,0.888
+PRD0063,Juice_0063,FMCG,Juice,Brand_H,87.06,139.29,180.0,10,1.492
+PRD0064,Pasta_0064,FMCG,Pasta,Brand_G,130.34,188.69,720.0,15,0.891
+PRD0065,Home Appliances_0065,Industrial / Electronics,Home Appliances,Brand_H,31081.39,38921.72,,3,0.704
+PRD0066,Bottled Water_0066,FMCG,Bottled Water,Brand_D,18.42,36.0,720.0,3,1.424
+PRD0067,Sugar_0067,FMCG,Sugar,Brand_E,111.8,184.44,120.0,15,1.205
+PRD0068,Carbonated Drinks_0068,FMCG,Carbonated Drinks,Brand_A,63.08,115.37,720.0,15,1.333
+PRD0069,TV_0069,Industrial / Electronics,TV,Brand_G,31247.99,43346.02,,15,0.653
+PRD0070,Juice_0070,FMCG,Juice,Brand_E,140.44,215.61,120.0,21,1.195
+PRD0071,Edible Oil_0071,FMCG,Edible Oil,Brand_E,277.43,472.42,180.0,15,1.265
+PRD0072,Bottled Water_0072,FMCG,Bottled Water,Brand_G,44.76,64.88,365.0,3,0.889
+PRD0073,Dairy Products_0073,FMCG,Dairy Products,Brand_G,71.39,137.73,720.0,7,1.002
+PRD0074,Bottled Water_0074,FMCG,Bottled Water,Brand_F,22.31,36.67,720.0,5,1.024
+PRD0075,IT Accessories_0075,Industrial / Electronics,IT Accessories,Brand_D,11473.37,15022.88,,21,0.845
+PRD0076,Dairy Products_0076,FMCG,Dairy Products,Brand_D,83.92,121.43,720.0,15,1.471
+PRD0077,IT Accessories_0077,Industrial / Electronics,IT Accessories,Brand_D,4035.9,6621.13,,15,1.04
+PRD0078,Bottled Water_0078,FMCG,Bottled Water,Brand_G,54.22,88.16,90.0,3,0.873
+PRD0079,Small Electronics_0079,Industrial / Electronics,Small Electronics,Brand_B,14585.1,19136.48,,21,1.032
+PRD0080,Dairy Products_0080,FMCG,Dairy Products,Brand_B,70.08,130.42,365.0,10,1.071
+PRD0081,Dairy Products_0081,FMCG,Dairy Products,Brand_A,75.14,134.86,180.0,3,1.259
+PRD0082,Dairy Products_0082,FMCG,Dairy Products,Brand_E,99.89,178.5,720.0,21,1.429
+PRD0083,IT Accessories_0083,Industrial / Electronics,IT Accessories,Brand_B,7961.87,11505.38,,7,1.046
+PRD0084,Pasta_0084,FMCG,Pasta,Brand_A,107.31,159.91,120.0,7,1.49
+PRD0085,Pasta_0085,FMCG,Pasta,Brand_B,107.01,156.81,90.0,3,1.371
+PRD0086,Carbonated Drinks_0086,FMCG,Carbonated Drinks,Brand_G,31.7,61.37,365.0,15,1.35
+PRD0087,IT Accessories_0087,Industrial / Electronics,IT Accessories,Brand_C,8380.39,11030.51,,3,0.906
+PRD0088,Carbonated Drinks_0088,FMCG,Carbonated Drinks,Brand_A,51.76,72.92,720.0,3,0.866
+PRD0089,TV_0089,Industrial / Electronics,TV,Brand_B,54331.99,86933.59,,21,0.837
+PRD0090,Home Appliances_0090,Industrial / Electronics,Home Appliances,Brand_F,51882.65,66549.93,,21,1.074
+PRD0091,Smartphones_0091,Industrial / Electronics,Smartphones,Brand_E,17170.83,28319.17,,21,0.904
+PRD0092,Home Appliances_0092,Industrial / Electronics,Home Appliances,Brand_B,108107.41,146925.39,,5,1.084
+PRD0093,Home Appliances_0093,Industrial / Electronics,Home Appliances,Brand_A,28329.63,37285.28,,10,0.738
+PRD0094,Juice_0094,FMCG,Juice,Brand_A,142.3,200.73,365.0,5,1.067
+PRD0095,Telecom Devices_0095,Industrial / Electronics,Telecom Devices,Brand_E,27869.9,34170.74,,21,0.694
+PRD0096,Home Appliances_0096,Industrial / Electronics,Home Appliances,Brand_G,22144.15,35241.55,,7,0.402
+PRD0097,Biscuits_0097,FMCG,Biscuits,Brand_C,55.66,85.21,90.0,7,1.417
+PRD0098,TV_0098,Industrial / Electronics,TV,Brand_B,79390.31,122280.63,,10,0.957
+PRD0099,Sugar_0099,FMCG,Sugar,Brand_F,63.06,119.76,90.0,5,0.985
+PRD0100,Juice_0100,FMCG,Juice,Brand_F,89.86,176.66,90.0,21,1.085
+PRD0101,Biscuits_0101,FMCG,Biscuits,Brand_C,38.45,68.55,90.0,15,0.768
+PRD0102,Small Electronics_0102,Industrial / Electronics,Small Electronics,Brand_B,9909.71,12916.89,,15,0.725
+PRD0103,Bottled Water_0103,FMCG,Bottled Water,Brand_E,29.66,45.15,180.0,5,1.126
+PRD0104,Bottled Water_0104,FMCG,Bottled Water,Brand_G,28.16,53.83,720.0,3,0.846
+PRD0105,Small Electronics_0105,Industrial / Electronics,Small Electronics,Brand_D,10494.39,16754.89,,3,1.012
+PRD0106,Home Appliances_0106,Industrial / Electronics,Home Appliances,Brand_F,79433.92,112591.08,,5,0.767
+PRD0107,Biscuits_0107,FMCG,Biscuits,Brand_D,63.6,120.43,90.0,5,0.97
+PRD0108,Bottled Water_0108,FMCG,Bottled Water,Brand_E,36.83,51.37,720.0,21,1.447
+PRD0109,Sugar_0109,FMCG,Sugar,Brand_F,73.37,137.06,180.0,3,0.77
+PRD0110,Bottled Water_0110,FMCG,Bottled Water,Brand_C,20.32,31.09,120.0,10,1.161
+PRD0111,Sugar_0111,FMCG,Sugar,Brand_B,74.39,138.37,180.0,7,1.357
+PRD0112,Bottled Water_0112,FMCG,Bottled Water,Brand_C,43.78,80.31,120.0,10,0.959
+PRD0113,Carbonated Drinks_0113,FMCG,Carbonated Drinks,Brand_G,74.07,112.98,720.0,10,1.105
+PRD0114,Bottled Water_0114,FMCG,Bottled Water,Brand_B,19.01,33.11,120.0,10,1.139
+PRD0115,Biscuits_0115,FMCG,Biscuits,Brand_A,96.4,173.38,720.0,7,0.702
+PRD0116,Sugar_0116,FMCG,Sugar,Brand_D,89.57,155.3,90.0,10,1.381
+PRD0117,Edible Oil_0117,FMCG,Edible Oil,Brand_A,531.22,751.98,365.0,21,1.003
+PRD0118,Edible Oil_0118,FMCG,Edible Oil,Brand_E,288.12,426.87,365.0,15,0.831
+PRD0119,Home Appliances_0119,Industrial / Electronics,Home Appliances,Brand_B,88416.14,110557.41,,3,0.553
+PRD0120,Small Electronics_0120,Industrial / Electronics,Small Electronics,Brand_G,30071.64,40786.03,,3,0.732
+PRD0121,Carbonated Drinks_0121,FMCG,Carbonated Drinks,Brand_C,61.18,99.15,720.0,7,1.425
+PRD0122,Bottled Water_0122,FMCG,Bottled Water,Brand_E,38.82,67.66,365.0,3,1.335
+PRD0123,Pasta_0123,FMCG,Pasta,Brand_E,134.86,187.44,90.0,7,0.949
+PRD0124,Small Electronics_0124,Industrial / Electronics,Small Electronics,Brand_B,8775.38,11590.87,,3,0.695
+PRD0125,Edible Oil_0125,FMCG,Edible Oil,Brand_E,281.93,410.85,365.0,15,1.018
+PRD0126,Dairy Products_0126,FMCG,Dairy Products,Brand_D,131.69,200.01,180.0,5,1.255
+PRD0127,Edible Oil_0127,FMCG,Edible Oil,Brand_D,572.17,804.74,120.0,5,1.458
+PRD0128,Sugar_0128,FMCG,Sugar,Brand_D,67.36,121.09,365.0,10,1.174
+PRD0129,IT Accessories_0129,Industrial / Electronics,IT Accessories,Brand_D,12616.88,16697.99,,5,0.422
+PRD0130,Bottled Water_0130,FMCG,Bottled Water,Brand_F,52.34,74.19,180.0,15,1.061
+PRD0131,Small Electronics_0131,Industrial / Electronics,Small Electronics,Brand_F,8489.86,10825.48,,7,0.566
+PRD0132,Edible Oil_0132,FMCG,Edible Oil,Brand_E,370.77,558.62,120.0,5,1.342
+PRD0133,Pasta_0133,FMCG,Pasta,Brand_C,110.72,160.47,120.0,5,1.073
+PRD0134,Home Appliances_0134,Industrial / Electronics,Home Appliances,Brand_A,23571.13,29434.3,,10,0.499
+PRD0135,Biscuits_0135,FMCG,Biscuits,Brand_D,69.59,103.61,180.0,5,1.206
+PRD0136,Smartphones_0136,Industrial / Electronics,Smartphones,Brand_D,58210.46,92002.41,,15,0.632
+PRD0137,Pasta_0137,FMCG,Pasta,Brand_C,98.43,191.22,180.0,21,0.868
+PRD0138,Edible Oil_0138,FMCG,Edible Oil,Brand_F,404.52,693.74,180.0,7,0.753
+PRD0139,Juice_0139,FMCG,Juice,Brand_A,93.8,154.82,180.0,15,0.824
+PRD0140,Bottled Water_0140,FMCG,Bottled Water,Brand_G,29.32,52.4,120.0,10,1.027
+PRD0141,IT Accessories_0141,Industrial / Electronics,IT Accessories,Brand_G,5810.09,8054.14,,7,0.503
+PRD0142,Biscuits_0142,FMCG,Biscuits,Brand_D,50.41,74.58,180.0,5,1.41
+PRD0143,Small Electronics_0143,Industrial / Electronics,Small Electronics,Brand_D,22030.11,28334.29,,15,1.07
+PRD0144,Sugar_0144,FMCG,Sugar,Brand_G,99.17,142.25,120.0,15,0.768
+PRD0145,Edible Oil_0145,FMCG,Edible Oil,Brand_G,533.71,832.04,120.0,15,1.414
+PRD0146,Juice_0146,FMCG,Juice,Brand_E,113.37,195.52,365.0,21,1.365
+PRD0147,Smartphones_0147,Industrial / Electronics,Smartphones,Brand_F,34290.64,51581.74,,10,1.059
+PRD0148,Juice_0148,FMCG,Juice,Brand_A,114.12,159.21,90.0,21,1.088
+PRD0149,TV_0149,Industrial / Electronics,TV,Brand_C,83309.72,126854.34,,21,0.411
+PRD0150,TV_0150,Industrial / Electronics,TV,Brand_F,124529.8,165582.98,,5,0.847
+PRD0151,Juice_0151,FMCG,Juice,Brand_F,90.05,160.71,90.0,5,1.024
+PRD0152,IT Accessories_0152,Industrial / Electronics,IT Accessories,Brand_F,872.54,1384.73,,7,1.02
+PRD0153,Dairy Products_0153,FMCG,Dairy Products,Brand_B,111.98,183.96,120.0,15,1.432
+PRD0154,Juice_0154,FMCG,Juice,Brand_E,80.37,139.09,180.0,10,0.847
+PRD0155,IT Accessories_0155,Industrial / Electronics,IT Accessories,Brand_A,5135.7,7740.17,,7,0.585
+PRD0156,Bottled Water_0156,FMCG,Bottled Water,Brand_B,51.07,86.96,720.0,10,1.087
+PRD0157,Bottled Water_0157,FMCG,Bottled Water,Brand_B,33.6,65.7,180.0,3,1.177
+PRD0158,IT Accessories_0158,Industrial / Electronics,IT Accessories,Brand_E,4731.65,6985.65,,7,0.63
+PRD0159,Carbonated Drinks_0159,FMCG,Carbonated Drinks,Brand_C,57.57,84.64,720.0,21,0.702
+PRD0160,Dairy Products_0160,FMCG,Dairy Products,Brand_A,70.21,134.98,180.0,5,1.47
+PRD0161,Smartphones_0161,Industrial / Electronics,Smartphones,Brand_H,23198.55,32255.24,,15,0.998
+PRD0162,IT Accessories_0162,Industrial / Electronics,IT Accessories,Brand_A,10095.13,12830.25,,10,0.5
+PRD0163,Juice_0163,FMCG,Juice,Brand_A,56.47,87.22,120.0,5,1.171
+PRD0164,Juice_0164,FMCG,Juice,Brand_H,65.18,123.8,90.0,5,0.854
+PRD0165,Edible Oil_0165,FMCG,Edible Oil,Brand_B,421.25,610.82,180.0,3,0.955
+PRD0166,Home Appliances_0166,Industrial / Electronics,Home Appliances,Brand_C,71071.39,100691.42,,5,1.008
+PRD0167,Telecom Devices_0167,Industrial / Electronics,Telecom Devices,Brand_F,31563.17,40628.38,,3,0.731
+PRD0168,Smartphones_0168,Industrial / Electronics,Smartphones,Brand_G,63414.15,86220.29,,7,0.486
+PRD0169,Small Electronics_0169,Industrial / Electronics,Small Electronics,Brand_H,1928.8,3009.98,,7,0.607
+PRD0170,Sugar_0170,FMCG,Sugar,Brand_D,99.37,148.58,720.0,3,0.73
+PRD0171,Dairy Products_0171,FMCG,Dairy Products,Brand_D,165.34,247.14,90.0,15,0.969
+PRD0172,Smartphones_0172,Industrial / Electronics,Smartphones,Brand_D,17971.86,26506.51,,5,0.53
+PRD0173,Carbonated Drinks_0173,FMCG,Carbonated Drinks,Brand_A,61.43,87.73,90.0,10,0.788
+PRD0174,Juice_0174,FMCG,Juice,Brand_H,106.78,191.72,365.0,21,1.034
+PRD0175,Sugar_0175,FMCG,Sugar,Brand_H,95.26,177.48,365.0,10,0.752
+PRD0176,Small Electronics_0176,Industrial / Electronics,Small Electronics,Brand_B,20332.34,28524.95,,3,0.485
+PRD0177,Carbonated Drinks_0177,FMCG,Carbonated Drinks,Brand_G,106.17,155.73,720.0,3,0.746
+PRD0178,Dairy Products_0178,FMCG,Dairy Products,Brand_B,134.07,249.08,120.0,21,1.112
+PRD0179,Home Appliances_0179,Industrial / Electronics,Home Appliances,Brand_G,87755.16,135137.47,,3,0.479
+PRD0180,Sugar_0180,FMCG,Sugar,Brand_E,122.9,204.61,180.0,3,0.918

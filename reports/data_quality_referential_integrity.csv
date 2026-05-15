@@ -1,0 +1,16 @@
+Check,Number_of_Records
+Sales orders with invalid product_id,0
+Sales orders with invalid customer_id,0
+Sales orders with invalid region_id,0
+Sales orders with invalid warehouse_id,0
+Inventory with invalid product_id,0
+Production with invalid product_id,0
+Deliveries with invalid order_id,0
+Deliveries with invalid customer_id,0
+Deliveries with invalid region_id,0
+Deliveries with invalid warehouse_id,0
+Returns with invalid order_id,0
+Returns with invalid customer_id,0
+Returns with invalid product_id,0
+Promotions with invalid product_id,0
+Promotions with invalid region_id,0
