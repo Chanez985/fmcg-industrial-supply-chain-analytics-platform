@@ -1,45 +1,36 @@
 # FMCG & Industrial Supply Chain Analytics Platform
 
-End-to-end Data Analytics project for FMCG and industrial companies such as beverage, food, electronics, appliance and distribution businesses.
+End-to-end Supply Chain, Sales and Operations Analytics project designed for FMCG and industrial companies such as Condor, IRIS, Cevital, Hamoud Boualem, Rouiba and similar manufacturing or distribution businesses.
 
-This project simulates a real business analytics use case for companies such as Condor, IRIS, Cevital, Hamoud Boualem, Rouiba and other FMCG / industrial organizations. It covers sales performance, inventory monitoring, delivery service level, production efficiency, product prioritization, regional growth analysis, SQL analytics, automated Excel reporting and machine learning demand forecasting.
+This project builds a complete analytics platform covering sales performance, inventory monitoring, delivery service level, production performance, product prioritization, regional growth analysis, SQL data mart creation, automated Excel reporting, interactive dashboarding and machine learning demand forecasting.
+
+## Live Dashboard
+
+Interactive HTML dashboard:
+
+[Open Dashboard](https://chanez985.github.io/fmcg-industrial-supply-chain-analytics-platform/dashboard/)
 
 ## Project Objective
 
-The objective of this project is to build a complete decision-support analytics platform that helps business, supply chain and operations teams answer key questions:
+The objective of this project is to build a decision-support analytics platform that helps business, supply chain, sales and operations teams answer key questions:
 
 - Which products and regions generate the highest revenue and margin?
-- Which channels contribute the most to sales performance?
+- Which sales channels drive business performance?
 - Where are the main stockout, overstock and delivery risks?
 - Which products require operational attention?
 - Which regions should be prioritized for growth?
 - Can demand be forecasted to improve replenishment and production planning?
-- How can business KPIs be automated through SQL, Excel and dashboards?
+- How can business KPIs be automated using Python, SQL, Excel and dashboards?
 
 ## Business Context
 
-FMCG and industrial companies often manage large volumes of orders, products, customers, warehouses, deliveries, inventory movements and production records.
+FMCG and industrial companies manage large volumes of products, orders, customers, warehouses, deliveries, inventory movements and production records.
 
-This project reproduces that environment using synthetic but realistic business data. It combines commercial performance analytics with operational risk monitoring to support better decision-making across sales, supply chain, logistics, production and management teams.
+This project simulates that environment using synthetic but realistic business data. It combines commercial performance analytics with operational risk monitoring to support better decision-making across sales, supply chain, logistics, production and management teams.
 
 ## Dataset Overview
 
 The project uses synthetic business data covering the full order-to-delivery and supply chain process.
-
-Main datasets created:
-
-- Products
-- Regions
-- Customers
-- Warehouses
-- Promotions
-- Sales orders
-- Inventory
-- Production
-- Deliveries
-- Returns
-
-Dataset volumes:
 
 | Dataset | Rows |
 |---|---:|
@@ -54,7 +45,7 @@ Dataset volumes:
 | Deliveries | 52,000 |
 | Returns | 1,762 |
 
-## Tools & Technologies
+## Tools and Technologies
 
 - Python
 - Pandas
@@ -66,11 +57,10 @@ Dataset volumes:
 - Excel / WPS Office
 - HTML / CSS
 - Jupyter Notebook
-- Git & GitHub
+- Git and GitHub
+- GitHub Pages
 
 ## Project Workflow
-
-The project follows an end-to-end analytics workflow:
 
 1. Project setup and folder structure
 2. Synthetic business data creation
@@ -83,8 +73,9 @@ The project follows an end-to-end analytics workflow:
 9. Automated Excel report
 10. Interactive HTML dashboard
 11. Dashboard screenshots and documentation
+12. GitHub deployment with GitHub Pages
 
-## Key Executive KPIs
+## Executive KPI Overview
 
 | KPI | Value |
 |---|---:|
@@ -104,7 +95,7 @@ The project follows an end-to-end analytics workflow:
 
 ## Sales Performance Analysis
 
-The sales analysis identifies the main revenue drivers by business line, sales channel, product category, product and region.
+The sales analysis identifies the main revenue drivers by business line, channel, product category, product and region.
 
 Key findings:
 
@@ -127,7 +118,7 @@ Products were scored using commercial and operational indicators:
 - Operational risk score
 - Final product priority score
 
-Product segmentation:
+### Product Segmentation
 
 | Product Segment | Products | Percentage |
 |---|---:|---:|
@@ -137,7 +128,7 @@ Product segmentation:
 | Operational Attention Product | 3 | 1.67% |
 | Strategic Product | 1 | 0.56% |
 
-Top priority product:
+### Top Priority Product
 
 | Product | Segment | Priority Score |
 |---|---|---:|
@@ -145,7 +136,7 @@ Top priority product:
 
 ## Region Performance Scoring
 
-Regions were scored based on commercial potential and service risk.
+Regions were scored using commercial potential and service risk indicators.
 
 Indicators used:
 
@@ -160,7 +151,7 @@ Indicators used:
 - Regional service risk score
 - Final region priority score
 
-Top strategic growth regions:
+### Top Strategic Growth Regions
 
 | Region | Segment | Priority Score |
 |---|---|---:|
@@ -172,15 +163,17 @@ Top strategic growth regions:
 
 The project monitors key operational risks across the supply chain.
 
-Main operational findings:
+Main findings:
 
-- Stockout order rate: 6.54%
-- Estimated lost sales revenue: 107M+
-- Overstock inventory records: 31.30%
-- Late delivery orders: 47.07%
-- Very late delivery orders: 9.01%
-- Return order rate: 3.39%
-- High defect production records: 10.97%
+| Operational Indicator | Value |
+|---|---:|
+| Stockout Order Rate | 6.54% |
+| Estimated Lost Sales Revenue | 107M+ |
+| Inventory Overstock Records | 31.30% |
+| Late Delivery Orders | 47.07% |
+| Very Late Delivery Orders | 9.01% |
+| Return Order Rate | 3.39% |
+| High Defect Production Records | 10.97% |
 
 These indicators help identify where supply chain, logistics and production teams should focus improvement actions.
 
@@ -188,7 +181,7 @@ These indicators help identify where supply chain, logistics and production team
 
 A machine learning demand forecasting model was built to predict daily demand by product category.
 
-Modeling approach:
+### Modeling Approach
 
 - Baseline model: previous week same category
 - Machine learning model: Random Forest Regressor
@@ -203,7 +196,7 @@ Modeling approach:
   - Calendar variables
   - Product category variables
 
-Model performance:
+### Model Performance
 
 | Model | MAE | RMSE | MAPE |
 |---|---:|---:|---:|
@@ -212,7 +205,7 @@ Model performance:
 
 The Random Forest model significantly improved forecasting accuracy compared with the baseline.
 
-Top forecasting drivers:
+### Top Forecasting Drivers
 
 1. rolling_mean_14d
 2. Orders
@@ -268,7 +261,7 @@ Excel report:
 
 reports/industrial_fmcg_supply_chain_analytics_report.xlsx
 
-Main report sheets include:
+Main report sheets:
 
 Executive KPIs
 Business Line
@@ -291,21 +284,21 @@ dashboard/index.html
 Dashboard sections:
 
 Executive KPI Overview
-Sales & Margin Performance
-Product & Region Priority Scoring
-Inventory, Delivery & Production Monitoring
+Sales and Margin Performance
+Product and Region Priority Scoring
+Inventory, Delivery and Production Monitoring
 Demand Forecasting
 Business Conclusion
 Dashboard Screenshots
-1. Executive Overview
+Executive Overview
 
-2. Sales & Margin Performance
+Sales and Margin Performance
 
-3. Product & Region Priority Scoring
+Product and Region Priority Scoring
 
-4. Inventory, Delivery & Production Monitoring
+Inventory, Delivery and Production Monitoring
 
-5. Demand Forecasting
+Demand Forecasting
 
 Project Structure
 fmcg-industrial-supply-chain-analytics-platform/
@@ -365,9 +358,14 @@ notebook/industrial_fmcg_supply_chain_analytics.ipynb
 
 Run all notebook cells.
 
-Open the dashboard:
+Open the dashboard locally:
 
 dashboard/index.html
+
+Or open the deployed dashboard:
+
+Open Live Dashboard
+
 Business Recommendations
 
 Based on the analysis, the main recommendations are:
@@ -404,6 +402,7 @@ Automated Excel reporting
 Interactive dashboarding
 Business recommendations
 GitHub portfolio documentation
+GitHub Pages deployment
 Target Roles
 
 This project is relevant for roles such as:
@@ -419,6 +418,6 @@ Consulting Analyst
 Performance Analyst
 Author
 
-Chinez Benidir
-Data Science and Statistics student
+Chanez Benidir
+Data Science and Statistics Student
 GitHub: Chanez985
